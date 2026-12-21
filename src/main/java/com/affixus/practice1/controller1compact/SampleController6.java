@@ -5,6 +5,7 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
 import jakarta.validation.Valid;
@@ -15,6 +16,18 @@ import jakarta.validation.constraints.NotBlank;
 @RequestMapping("/api/sample6")
 public class SampleController6 {
     
+    @GetMapping("/hello")
+    public ResponseEntity<String> sayHello(@RequestParam int id) {
+
+        if (id == 2) {
+            throw new RuntimeException("Sayhello;  Runtime exception");
+        }
+
+        var result = "Hello World";
+        return ResponseEntity.ok(result);
+    }
+
+
 
     @PostMapping("/createUser")
     public ResponseEntity<SampleUser6> createUser(@Valid @RequestBody SampleUser6 user) {
