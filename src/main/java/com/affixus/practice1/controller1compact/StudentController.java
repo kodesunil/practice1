@@ -1,4 +1,4 @@
-package com.affixus.practice1.controller1;
+package com.affixus.practice1.controller1compact;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
