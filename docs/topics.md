@@ -3,7 +3,7 @@
 - @Value and Property File
 - API Integration (jsonplaceholder)
 - Datbase (JPA / JDBC / Database (H2, MySQL))
-    Add Dependency
+    Add Dependency (3 Dependncy)
     Add Properties
     Check DB console
     
