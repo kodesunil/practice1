@@ -6,6 +6,11 @@
     Add Dependency
     Add Properties
     Check DB console
+    
+    Code Change
+        Modal Update (with Entity and Id Annoation)
+        ProductReposiotry
+        
 
 # Session 3
 - ResponseEntity
