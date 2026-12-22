@@ -2,7 +2,10 @@
 # Session 4
 - @Value and Property File
 - API Integration (jsonplaceholder)
-- Datbase (JDBC)
+- Datbase (JPA / JDBC / Database (H2, MySQL))
+    Add Dependency
+    Add Properties
+    Check DB console
 
 # Session 3
 - ResponseEntity
